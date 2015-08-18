@@ -11,3 +11,7 @@ Wiki Contents:
 * [From the Terminal](wiki/Terminal-Usage)
 * [As a Module](wiki/Module-Usage)
 * [network.cfg](wiki/Network-Configuration)
+* [Training a Network](wiki/Training-a-Network)
+* [Making Predictions](wiki/Making-Predictions)
+* [Analyzing Predictions](wiki/Testing-Predictions)
+* [Viewing the Results](Viewing-Analysis-Results)
