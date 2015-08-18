@@ -38,7 +38,7 @@ seg_file = groundtruth_seg.h5
 [Training]
 #Parameters defining how the network is to be trained.
 use_malis = False
-trainer_folder = trainer/
+learning_method = ADAM
 learning_rate = 0.0001
 beta1 = 0.9
 beta2 = 0.9
@@ -46,6 +46,7 @@ damping = 1.0e-8
 batch_size = 10
 num_epochs = 1
 early_stop = False
+trainer_folder = trainer/
 log_folder =  
 log_interval = 100
 print_updates = True
