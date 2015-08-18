@@ -1,0 +1,1 @@
+The Analyzer class can load the results from multiple networks and display them. Results that may be displayed include learning curves, a comparison of the prediction and target affinities, and various performance metrics, including the pixel error, rand index, and ROC curves.
