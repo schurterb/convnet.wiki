@@ -1,4 +1,4 @@
-Predictions can be made on the test data referenced in [Testing Data] in the network config file with the following command.
+Predictions can be made on the test data referenced in [Testing Data] in the [network config file](Network-Configuration) with the following command.
 ```
 python predict.py
 ```
