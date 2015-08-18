@@ -59,4 +59,4 @@ prediction_file_name = test_prediction
 test_folder = results/
 ```
 
-The parameters necessary for creating, training, and testing a network can also be fed directly to the appropriate objects within Python See [Module Usage](wiki/Module-Usage).
+The parameters necessary for creating, training, and testing a network can also be fed directly to the appropriate objects within Python See ([Module Usage](Module-Usage)).
