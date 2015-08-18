@@ -28,4 +28,4 @@ net_trainer = convnet.Trainer(network, training_data, training_labels, training_
                               log_interval = 100,
                               log_folder = 'trainer_log/')
 ```
-Look here for more about [training a network](Train-a-Network).
+Look here for more about [training a network](Training-a-Network).
