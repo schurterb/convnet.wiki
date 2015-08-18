@@ -5,7 +5,7 @@ This is a python implementation of a convolutional network for segmenting 3-dime
 
 The latest edition of Theano can be found [here](https://github.com/Theano/Theano).
 
-The Anaconda distribution of Python is recommended as it covers all dependencies for the convolutional_network module.
+The Anaconda distribution of Python is recommended as it covers all dependencies (except for Matlab, which is used to analyze the predictions made by a network).
 
 Wiki Contents:
 * [From the Terminal](wiki/Terminal-Usage)
