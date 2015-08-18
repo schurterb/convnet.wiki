@@ -15,4 +15,4 @@ The Anaconda distribution of Python is recommended as it covers all dependencies
 Wiki Contents:
 * [From the Terminal](wiki/Terminal-Usage)
 * [As a Module](wiki/Module-Usage)
-* [network.cfg](wiki/network.cfg)
+* [network.cfg](wiki/Network-Configuration)
