@@ -17,21 +17,18 @@ log_folder =
 log_interval = 100
 print_updates = True
 ```
-
-Current options for learning methods include
-* standardSGD with a constant learning rate (default)
+The various parameters for learning, including learning rate, decay factor(s), and the damping term, may be set with key-word arguments; however, they also have default settings that allow reasonable performance with each learning method. Current options for learning methods include:
+* standardSGD - Gradient Descent with a constant learning rate (default)
 * RMSprop - beta2 is the decay factor
-* ADAM - beta2 is the decay for the variance term (as with RMSprop)
-beta1 is the decay for the momentum term
-* malis - see this [paper](http://papers.nips.cc/paper/3887-maximin-affinity-learning-of-image-segmentation)
+* ADAM - beta2 is the decay for the variance term,beta1 is the decay for the momentum term
+Each learning method can also be used with MALIS.
 
-Epoch size is defined to be approximately the entire training set and is, thus, not directly configurable.
+Epoch size is defined to be approximately the entire training set and is, thus, not directly configurable. 
 
-Setting the early_stop flag allows the trainer to automatically stop when the cost stops decreasing.
-(Note, this does not work for malis.)
+Setting the early_stop flag allows the trainer to automatically stop when the cost is no longer significantly decreasing.
 
 If a trainer folder (created by a previous training period) is available, 
-the training can be restarted without any discontinuity.
+the training can be restarted without any discontinuity. Simply set the `trainer_folder` key-word argument to the `trainer/` folder created during the last training session.
 
 A network from the networks folder, such as conv-8.25.5 can be trained directly by calling:
 ```
