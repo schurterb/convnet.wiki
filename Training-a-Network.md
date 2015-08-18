@@ -1,10 +1,10 @@
-Parameters defining the training regiment for the network are listed under the
-[Training] section. By default, all training is done stochastically.
+By default, all training is done stochastically. Parameters defining the training regiment for the network are listed under the [Training] section. If trainer class is being used within Python, then these parameters can be fed to trainer as key-word arguments (see [Module Usage](Module-Usage)).
 
 ```
+#Default trainer parameters
 [Training]
 use_malis = False
-learning_method = ADAM
+learning_method = standardSGD
 learning_rate = 0.0001
 beta1 = 0.9
 beta2 = 0.9
@@ -17,13 +17,15 @@ log_folder =
 log_interval = 100
 print_updates = True
 ```
-The various parameters for learning, including learning rate, decay factor(s), and the damping term, may be set with key-word arguments; however, they also have default settings that allow reasonable performance with each learning method. Current options for learning methods include:
+The trainer assumes default values that allow reasonable performance with each learning method. If the trainer is being called directly, these values will be assumed for any key-word argument not provided. However, an error will result if an argument is not provided in the config file. 
+
+Current options for learning methods include:
 * standardSGD - Gradient Descent with a constant learning rate (default)
 * RMSprop - beta2 is the decay factor
 * ADAM - beta2 is the decay for the variance term,beta1 is the decay for the momentum term
 Each learning method can also be used with MALIS.
 
-Epoch size is defined to be approximately the entire training set and is, thus, not directly configurable. 
+The length of an epoch is defined to be approximately the entire training set and is, thus, not directly configurable. 
 
 Setting the early_stop flag allows the trainer to automatically stop when the cost is no longer significantly decreasing.
 
@@ -32,5 +34,5 @@ the training can be restarted without any discontinuity. Simply set the `trainer
 
 A network from the networks folder, such as conv-8.25.5 can be trained directly by calling:
 ```
-python train_network.py -n conv-8.25.5
+python train.py -n conv-8.25.5
 ```
