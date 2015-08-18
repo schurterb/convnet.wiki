@@ -1,3 +1,5 @@
+convolutional_network allows the creation of any purely convolutional network of any depth, width and filter size (within the limits provided by memory). The networks are purely convolutional in that they do not have any pooling, drop-out, or fully connected layers - only convolutions followed by the prescribed activation function.
+
 A template config file is included in the repository. Fields in the config file are as follows:
 
 General – General information for running the network, such as the directory for storing it in 	and the device to run it on.
