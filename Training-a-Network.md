@@ -4,6 +4,7 @@ By default, all training is done stochastically. Parameters defining the trainin
 #Default trainer parameters
 [Training]
 use_malis = False
+chunk_size = 42
 learning_method = standardSGD
 learning_rate = 0.0001
 beta1 = 0.9
