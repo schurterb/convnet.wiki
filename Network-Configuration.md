@@ -51,13 +51,9 @@ log_folder =
 log_interval = 100
 print_updates = True
 
-[Predicting]
+[Testing]
 prediction_folder = results/
 prediction_file_name = test_prediction
-#By default, the prediction will be an hdf5 file.
-
-[Testing]
-test_folder = results/
 ```
 
 The parameters necessary for creating, training, and testing a network can also be fed directly to the appropriate objects within Python See ([Module Usage](Module-Usage)).
