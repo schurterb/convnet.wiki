@@ -1,0 +1,1 @@
+MALIS is a training method that effectively uses the rand index as a cost function. 
