@@ -1,1 +1,5 @@
-MALIS is a training method that effectively uses the rand index as a cost function. 
+The [rand index](http://www.tandfonline.com/doi/abs/10.1080/01621459.1971.10482356) is a method for evaluating the similarity between data clusterings. Since segmented images can be viewed as sets of clustered pixels, it can be used to measure the similarity between image segmentations. 
+
+[MALIS](http://papers.nips.cc/paper/3887-maximin-affinity-learning-of-image-segmentation) is a training method that uses the rand index as a cost function and targets particular misclassified pixels in the affinity graph that cause whole portions of the segmented image to be misclassified. In convnet, it is treated as a cost function that uses the rand index. Thus, MALIS training can be used by setting the `cost_func` variable to `'rand'` in the config file or when initializing a trainer.
+
+Since MALIS assumes the algorithm being trained can already produce something of an affinity graph, it is recommended to start training a network with another cost function, such as the Mean-Square Error (use `'MSE'`).
