@@ -12,6 +12,7 @@ Wiki Contents:
 * [As a Module](wiki/Module-Usage)
 * [network.cfg](wiki/Network-Configuration)
 * [Training a Network](wiki/Training-a-Network)
+* [Using MALIS](wiki/MALIS)
 * [Making Predictions](wiki/Making-Predictions)
 * [Testing Predictions](wiki/Testing-Predictions)
 * [Viewing the Results](Viewing-Analysis-Results)
