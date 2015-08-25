@@ -15,6 +15,6 @@ Wiki Contents:
 * [Using MALIS](wiki/MALIS)
 * [Making Predictions](wiki/Making-Predictions)
 * [Testing Predictions](wiki/Testing-Predictions)
-* [Viewing the Results](Viewing-Analysis-Results)
+* [Viewing the Results](Viewing-Test-Results)
 
 After cloning the repository, run build.sh to compile malis and ready the scripts for running networks from the terminal.
