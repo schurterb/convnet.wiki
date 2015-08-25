@@ -35,6 +35,6 @@ the training can be restarted without any discontinuity. Simply set the `trainer
 
 A network from the networks folder, such as conv-8.25.5 can be trained directly by calling:
 ```
-python train.py -n conv-8.25.5
+python train -n conv-8.25.5
 ```
 By default, train.py will look in the directory it is called from for a `network.cfg` file. The `-c` flag can be used to specify the path to the config file, if it is in another directory or under another name. If it is in `convolutional_network/networks/`, then the `-n` flag can be used to specify the folder that contains the config file. Other options can be found with `--help`. 
