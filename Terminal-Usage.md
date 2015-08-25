@@ -7,4 +7,4 @@ python predict  #Make a prediction with the network
 python test     #Test the prediction made by the network
 ```
 
-By default, each of these will look in the directory they are called from for a `network.cfg` file. The `-c` flag can be used to specify the path to the config file, if it is in another directory. If it is in a folder within `convnet/networks/`, then the `-n` flag can be used to specify the folder that contains the config file. Other options can be found with `--help`. 
+By default, each of these will look in the directory they are called from for a `network.cfg` file. The `-c` flag can be used to specify the path to the config file, if it is in another directory. If it is in a folder within `networks/`, then the `-n` flag can be used to specify the folder that contains the config file. Other options can be found with `--help`. 
