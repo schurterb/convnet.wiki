@@ -22,3 +22,5 @@ results.learning('MSE') #Plots the learning curve based on training with the mea
 results.performance()   #Plots the test results
 results.display('conv-8.25.5') #Displays the raw image, target affinities, and predicted affinities.
 ```
+
+The results of the test script are stored in `errors_new.mat` in the same folder as the network config file.
