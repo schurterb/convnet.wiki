@@ -2,7 +2,7 @@ Prediction analysis is performed via a set of Matlab functions called from Pytho
 
 Predictions may be tested with the following command:
 ```
-python test.py
+python test
 ```
 By default, test.py will look in the directory it is called from for a `network.cfg` file. The `-c` flag can be used to specify the path to the config file, if it is in another directory or under another name. If it is in the local folder `networks/`, then the `-n` flag can be used to specify the folder that contains the config file. Furthermore, if there are multiple networks in a directory, their predictions can all be analyzed (in sequence) with the `-all` flag with the directory. Other options can be found with `--help`.
 
