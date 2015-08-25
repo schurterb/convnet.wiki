@@ -7,7 +7,7 @@ convnet.makeprediction(configFile)
 ...
 ```
 
-Alternatively, networks can be created using the CNN class and trained with the a Trainer object. Predictions made by a CNN object can be analyzed with an Analyzer. However, in this case, the parameters normally defined in the config file must be defined and given to their respective objects. 
+Alternatively, networks can be created using the CNN and Trainer classes. Predictions made by a CNN network can be [tested](Testing-Predictions) and [viewed](Viewing-Test-Results) with an Analyzer. However, in this case, the parameters normally defined in the config file must be defined and given to their respective objects. 
 
 ####Creating a Network
 If CNN is given the path to a `weights/` folder, then it is not necessary to provide the shape of the network. This will be inferred from the weights themselves. However, it is still necessary to provide the activation and cost functions.
