@@ -7,6 +7,8 @@ The latest edition of Theano can be found [here](https://github.com/Theano/Thean
 
 The Anaconda distribution of Python is recommended as it covers all dependencies (except for Matlab, which is used to analyze the predictions made by a network).
 
+After cloning the repository, run build.sh to compile malis and ready the scripts for running networks from the terminal.
+
 Wiki Contents:
 * [From the Terminal](wiki/Terminal-Usage)
 * [As a Module](wiki/Module-Usage)
