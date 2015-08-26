@@ -15,4 +15,7 @@ In [4]: res.performance() #Plots test performance for all loaded networks
 In [5]: res.display('conv-8.25.5') #Displays predictions made by specified network
 ```
 Different learning curves associated with different cost functions can be displayed by entering the name of the cost function into `Analyzer.learning()` - `rand` for rand index, `MSE` for mean-square-error, `class` for binary-classification.
+
+By default, `Analyzer.performance()` shows all available test results. To view the results from a particular set of networks, give the function a list of network-colour pairs. The results of each specified network will be plotted in its colour.
+
 `Analyzer.display` shows the predictions made by a network, along with the target affinities and the raw image fed to the network. The predictions for different networks can be brought up by entering the name of the network into the function.
